@@ -1,12 +1,12 @@
 from enum import Enum
 
 class TextType(Enum):
-    plain = "text (plain)"
-    bold = "**Bold text**"
-    italic = "_Italic text_"
-    code = "`Code text`"
-    link = "[anchor text](url)"
-    image = "![alt text](url)"
+    PLAIN = "text (plain)"
+    BOLD = "**Bold text**"
+    ITALIC = "_Italic text_"
+    CODE = "`Code text`"
+    LINK = "[anchor text](url)"
+    IMAGE = "![alt text](url)"
 
 class TextNode():
     
