@@ -1,7 +1,6 @@
 import unittest
 from textnode import TextNode, TextType
-from htmlnode import HTMLNode, LeafNode, ParentNode
-from split_delimiter import split_nodes_delimiter
+from inline_markdown import split_nodes_delimiter
 
 class TestSplit_Delimiter(unittest.TestCase):
     def test_nontext(self):
